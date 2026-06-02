@@ -1,0 +1,263 @@
+body {
+  padding: 20px;
+}
+
+.username-text {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.editor,
+.preview {
+  width: 100%;
+  max-width: 380px;
+  min-height: 700px;
+
+  border-radius: 25px;
+  padding: 25px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  background: #111827;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+input,
+textarea {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+}
+
+img {
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.preview-links {
+  margin-top: 25px;
+  position: relative;
+}
+
+.preview-header {
+  margin-bottom: 20px;
+}
+
+.editor,
+.preview {
+  position: relative;
+}
+
+
+.theme-toggle {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 20;
+  padding: 12px 12px;
+  height: 45px;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.theme-toggle:hover {
+  transform: scale(1.05);
+}
+
+.dark-btn {
+  background-color: #0c0c0c;
+  color: white;
+}
+
+.light-btn {
+  background-color: #ffd54f;
+  color: black;
+}
+
+.link-button {
+  color: white;
+  width: 220px;
+  padding: 12px;
+  margin-bottom: 10px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.link-button:hover {
+  transform: translateX(4px);
+}
+
+.link-button:active {
+  transform: scale(0.98);
+}
+
+.save-btn,
+.edit-btn {
+  width: 28%;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-top: 20px;
+  font-weight: 600;
+}
+
+.save-btn:hover {
+  transform: scale(1.05);
+}
+
+.edit-btn:hover {
+  transform: scale(1.05);
+}
+
+.color-picker {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  cursor: pointer;
+  padding: 0;
+
+}
+
+.form-input {
+  width: 90%;
+  padding: 12px;
+  margin-bottom: 12px;
+
+  border: 2px solid #d1d5db;
+  border-radius: 12px;
+
+  font-size: 15px;
+  font-family: inherit;
+  background-color: rgb(18, 19, 19);
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.form-input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 8px rgba(99, 102, 241, 0.3);
+}
+
+.file-upload-btn,
+.action-btn {
+  color: white;
+  border: none;
+
+  padding: 5px 10px;
+
+  border-radius: 12px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+
+  margin: 4px;
+}
+
+.action-btn:hover {
+  transform: translateY(-2px);
+}
+
+.copy-btn {
+  color: white;
+  border: none;
+  position: absolute;
+  bottom: 16px;
+  right: 16px;
+  z-index: 20;
+
+  padding: 5px 10px;
+
+  border-radius: 12px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+
+  margin: 4px;
+}
+
+.copy-btn:hover {
+  transform: translateY(-2px);
+}
+
+.edit-btn {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  z-index: 20;
+}
+
+
+.section-title {
+  width: 100%;
+  text-align: center;
+}
+
+.bottom-row {
+  width: 100%;
+
+  display: flex;
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-top: 20px;
+}
+
+.color-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.save-btn {
+  margin-top: 20px;
+}
+
+.file-upload-btn {
+  color: white;
+  padding: 12px 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  display: inline-block;
+}
+.file-upload-btn:hover {
+  transform: translateX(-2px);
+}
+
+.avatar-image {
+  width: 120px;
+  height: 120px;
+
+  object-fit: cover;
+
+  border-radius: 50%;
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
