@@ -54,7 +54,7 @@ function App() {
   const [uploadStatus, setUploadStatus] = useState('idle')
 
 
-  const [currentPage, setCurrentPage] = useState('home') // home, profile, linkManager, addLink, linkAdded, viewAll, linkly
+  const [currentPage, setCurrentPage] = useState('home') 
   const [profileStep, setProfileStep] = useState(1)
 
   const darkenColor = (color, percent) => {

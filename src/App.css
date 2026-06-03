@@ -292,7 +292,7 @@ img {
 
 
 
-/* Make inputs narrower and centered */
+
 .editor .form-input {
   width: 80%;
   max-width: 420px;
@@ -300,20 +300,20 @@ img {
   display: block;
 }
 
-/* Color picker & file upload centered */
+
 .editor .color-picker,
 .editor .file-upload-btn {
   display: block;
   margin: 10px auto;
 }
 
-/* Section titles centered */
+
 .editor .section-title {
   text-align: center;
   width: 100%;
 }
 
-/* For two-column rows (back/save pairs), keep spacing but centered */
+
 .editor .bottom-row,
 .editor .bottom-row > * {
   width: 80%;
@@ -321,14 +321,14 @@ img {
   margin: 8px auto;
 }
 
-/* Small preview inside editor remains full-width of the centered column */
+
 .small-preview {
   width: 80%;
   max-width: 420px;
   margin: 12px auto;
 }
 
-/* Center accent picker with label on top */
+
 .accent-container {
   width: 80%;
   max-width: 420px;
@@ -341,7 +341,7 @@ img {
 .accent-label {
   font-weight: 700;
   margin-bottom: 8px;
-  color: #111; /* change if you want different color or add dark-mode dynamic styles inline */
+  color: #111; 
 }
 
 .accent-label {
@@ -352,7 +352,6 @@ img {
   color: #ffffff;
 }
 
-/* Bigger app heading ("LinkLY") */
 .app-title {
   font-size: 3rem;
   font-weight: 800;
