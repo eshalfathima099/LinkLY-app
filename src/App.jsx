@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react'
 import './App.css'
 
-/* ----------------- Helper UI components (top-level to avoid remounting) ----------------- */
+
 
 const TopThemeToggle = ({ darkMode, setDarkMode }) => (
   <button className={`theme-toggle ${darkMode ? 'light-btn' : 'dark-btn'}`} onClick={() => setDarkMode(!darkMode)}>
@@ -34,10 +34,9 @@ const LivePreview = ({ name, username, bio, avatar, links, accentColor, darkMode
   </div>
 )
 
-/* ----------------- Main App ----------------- */
 
 function App() {
-  // profile + links state
+ 
   const [name, setName] = useState('')
   const [bio, setBio] = useState('')
   const [username, setUsername] = useState('')
@@ -48,13 +47,13 @@ function App() {
   const [linkUrl, setLinkUrl] = useState('')
   const [editingId, setEditingId] = useState(null)
 
-  // UI state
+
   const [copied, setCopied] = useState(false)
   const [loaded, setLoaded] = useState(false)
   const [darkMode, setDarkMode] = useState(false)
   const [uploadStatus, setUploadStatus] = useState('idle')
 
-  // navigation
+
   const [currentPage, setCurrentPage] = useState('home') // home, profile, linkManager, addLink, linkAdded, viewAll, linkly
   const [profileStep, setProfileStep] = useState(1)
 
@@ -67,7 +66,7 @@ function App() {
     return `rgb(${R}, ${G}, ${B})`
   }
 
-  // persist/load
+  
   useEffect(() => {
     if (!loaded) return
     const data = { name, bio, username, avatar, accentColor, links, darkMode }
@@ -106,7 +105,7 @@ function App() {
 
   const profileCreated = Boolean(name || username || bio || avatar)
 
-  // link operations
+ 
   const addLink = () => {
     if (!linkLabel || !linkUrl) return
     if (editingId) {
@@ -176,7 +175,7 @@ function App() {
           View Linkly Page
         </button>
 
-        {/* Accent color picker (label above, picker centered) */}
+       
         <div className="accent-container">
           <div className="accent-label" style={{ color: darkMode ? '#fff' : '#111' }}>Accent</div>
           <input
@@ -196,7 +195,7 @@ function App() {
       <TopThemeToggle darkMode={darkMode} setDarkMode={setDarkMode} />
       <h2>Profile Setup — Step {profileStep} / 3</h2>
 
-      {/* preview card: no links, no copy button */}
+      
       <div style={{ width: '100%', marginBottom: 12 }}>
         <LivePreview name={name} username={username} bio={bio} avatar={avatar} links={links} accentColor={accentColor} darkMode={darkMode} hideLinks={true} hideCopy={true} darkenColor={darkenColor} />
       </div>
@@ -349,7 +348,7 @@ function App() {
     </div>
   )
 
-  /* ----------------- Main render ----------------- */
+
   return (
     <div className="container" style={{ backgroundColor: darkMode ? '#131212' : '#e7c34bbd' }}>
       {currentPage === 'home' && HomePage}

@@ -262,7 +262,6 @@ img {
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
 }
 
-/* small preview used inside setup pages */
 .small-preview {
   width: 100%;
   margin-top: 12px;
@@ -273,20 +272,20 @@ img {
   background: transparent;
 }
 
-/* app-title and spacing */
+
 .app-title {
   margin: 8px 0 16px 0;
   font-size: 1.6rem;
   font-weight: 700;
 }
 
-/* ensure inputs are fully responsive inside editor */
+
 .editor input.form-input,
 .editor textarea.form-input {
   width: 100%;
 }
 
-/* keep editor scrollable on small screens */
+
 .editor {
   overflow-y: auto;
 }
